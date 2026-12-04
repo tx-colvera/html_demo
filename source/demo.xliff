@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file original="demo-app" source-language="en" datatype="plaintext">
+    <body>
+      <trans-unit id="app.title">
+        <source>Welcome to Demo App</source>
+        <note>Main heading on the home screen</note>
+      </trans-unit>
+      <trans-unit id="nav.home">
+        <source>Home</source>
+        <note>Navigation menu item</note>
+      </trans-unit>
+      <trans-unit id="nav.settings">
+        <source>Settings</source>
+        <note>Navigation menu item</note>
+      </trans-unit>
+      <trans-unit id="auth.login">
+        <source>Log in</source>
+        <note>Button label</note>
+      </trans-unit>
+      <trans-unit id="auth.logout">
+        <source>Log out</source>
+        <note>Button label</note>
+      </trans-unit>
+      <trans-unit id="greeting.user">
+        <source>Hello, {username}!</source>
+        <note>{username} is the user's display name; do not translate it</note>
+      </trans-unit>
+      <trans-unit id="cart.items">
+        <source>You have {count} items in your cart.</source>
+        <note>{count} is a number</note>
+      </trans-unit>
+      <trans-unit id="form.required">
+        <source>This field is required.</source>
+        <note>Form validation error</note>
+      </trans-unit>
+      <trans-unit id="terms.accept">
+        <source>I agree to the <g id="1">Terms of Service</g>.</source>
+        <note>The tagged text becomes a link</note>
+      </trans-unit>
+      <trans-unit id="error.network">
+        <source>Something went wrong. Please check your connection and try again.</source>
+        <note>Shown when a request fails</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
