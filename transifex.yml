@@ -8,7 +8,7 @@ filters:
 
   - filter_type: dir
     file_format: XLIFF
-    source_language: en
+    source_language: en_US
     source_file_extension: xliff
     source_file_dir: source/
     translation_files_expression: 'Translations/<lang>/'
