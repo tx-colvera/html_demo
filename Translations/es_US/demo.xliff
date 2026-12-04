@@ -1,0 +1,56 @@
+<?xml version="1.0" ?><xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="demo-app" source-language="en_US" datatype="plaintext" target-language="es-US">
+    <body>
+      <trans-unit id="app.title">
+        <source>Welcome to Demo App</source>
+        <target>Te damos la bienvenida a Demo App</target>
+        <note>Main heading on the home screen</note>
+      </trans-unit>
+      <trans-unit id="nav.home">
+        <source>Home</source>
+        <target>Inicio</target>
+        <note>Navigation menu item</note>
+      </trans-unit>
+      <trans-unit id="nav.settings">
+        <source>Settings</source>
+        <target>Configuración</target>
+        <note>Navigation menu item</note>
+      </trans-unit>
+      <trans-unit id="auth.login">
+        <source>Log in</source>
+        <target>Iniciar sesión</target>
+        <note>Button label</note>
+      </trans-unit>
+      <trans-unit id="auth.logout">
+        <source>Log out</source>
+        <target>Cerrar sesión</target>
+        <note>Button label</note>
+      </trans-unit>
+      <trans-unit id="greeting.user">
+        <source>Hello, {username}!</source>
+        <target>¡Hola, {username}!</target>
+        <note>{username} is the user&apos;s display name; do not translate it</note>
+      </trans-unit>
+      <trans-unit id="cart.items">
+        <source>You have {count} items in your cart.</source>
+        <target>Tienes {count} artículos en tu carrito.</target>
+        <note>{count} is a number</note>
+      </trans-unit>
+      <trans-unit id="form.required">
+        <source>This field is required.</source>
+        <target>Este campo es obligatorio.</target>
+        <note>Form validation error</note>
+      </trans-unit>
+      <trans-unit id="terms.accept">
+        <source>I agree to the <g id="1">Terms of Service</g>.</source>
+        <target>Acepto los <g id="1">Términos de servicio</g>.</target>
+        <note>The tagged text becomes a link</note>
+      </trans-unit>
+      <trans-unit id="error.network">
+        <source>Something went wrong. Please check your connection and try again.</source>
+        <target>Algo salió mal. Verifica tu conexión e inténtalo de nuevo.</target>
+        <note>Shown when a request fails</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
